@@ -1,0 +1,97 @@
+krs,kreis,typ,regierungsbezirk,kauffaelle_2022,kauffaelle_2024,veraenderung_abs,veraenderung_pct
+09161,Ingolstadt,Kreisfreie Stadt,Oberbayern,36,26,-10,-27.8
+09162,"München, Landeshauptstadt",Kreisfreie Stadt,Oberbayern,346,301,-45,-13.0
+09163,Rosenheim,Kreisfreie Stadt,Oberbayern,8,10,2,25.0
+09171,Altötting,Landkreis,Oberbayern,139,68,-71,-51.1
+09172,Berchtesgadener Land,Landkreis,Oberbayern,48,27,-21,-43.8
+09173,Bad Tölz-Wolfratshausen,Landkreis,Oberbayern,69,41,-28,-40.6
+09174,Dachau,Landkreis,Oberbayern,76,57,-19,-25.0
+09175,Ebersberg,Landkreis,Oberbayern,53,30,-23,-43.4
+09176,Eichstätt,Landkreis,Oberbayern,244,197,-47,-19.3
+09177,Erding,Landkreis,Oberbayern,117,112,-5,-4.3
+09178,Freising,Landkreis,Oberbayern,113,109,-4,-3.5
+09179,Fürstenfeldbruck,Landkreis,Oberbayern,67,84,17,25.4
+09180,Garmisch-Partenkirchen,Landkreis,Oberbayern,27,47,20,74.1
+09181,Landsberg am Lech,Landkreis,Oberbayern,156,102,-54,-34.6
+09182,Miesbach,Landkreis,Oberbayern,71,43,-28,-39.4
+09183,Mühldorf a.Inn,Landkreis,Oberbayern,134,87,-47,-35.1
+09184,München,Landkreis,Oberbayern,72,54,-18,-25.0
+09185,Neuburg-Schrobenhausen,Landkreis,Oberbayern,122,125,3,2.5
+09186,Pfaffenhofen a.d.Ilm,Landkreis,Oberbayern,155,108,-47,-30.3
+09187,Rosenheim,Landkreis,Oberbayern,116,112,-4,-3.4
+09188,Starnberg,Landkreis,Oberbayern,18,37,19,105.6
+09189,Traunstein,Landkreis,Oberbayern,69,87,18,26.1
+09190,Weilheim-Schongau,Landkreis,Oberbayern,74,71,-3,-4.1
+09261,Landshut,Kreisfreie Stadt,Niederbayern,32,24,-8,-25.0
+09262,Passau,Kreisfreie Stadt,Niederbayern,37,17,-20,-54.1
+09263,Straubing,Kreisfreie Stadt,Niederbayern,27,23,-4,-14.8
+09271,Deggendorf,Landkreis,Niederbayern,179,130,-49,-27.4
+09272,Freyung-Grafenau,Landkreis,Niederbayern,22,75,53,240.9
+09273,Kelheim,Landkreis,Niederbayern,221,135,-86,-38.9
+09274,Landshut,Landkreis,Niederbayern,191,124,-67,-35.1
+09275,Passau,Landkreis,Niederbayern,194,148,-46,-23.7
+09276,Regen,Landkreis,Niederbayern,124,54,-70,-56.5
+09277,Rottal-Inn,Landkreis,Niederbayern,189,141,-48,-25.4
+09278,Straubing-Bogen,Landkreis,Niederbayern,167,127,-40,-24.0
+09279,Dingolfing-Landau,Landkreis,Niederbayern,103,139,36,35.0
+09361,Amberg,Kreisfreie Stadt,Oberpfalz,39,28,-11,-28.2
+09362,Regensburg,Kreisfreie Stadt,Oberpfalz,32,21,-11,-34.4
+09363,Weiden i.d.OPf,Kreisfreie Stadt,Oberpfalz,13,13,0,0.0
+09371,Amberg-Sulzbach,Landkreis,Oberpfalz,135,122,-13,-9.6
+09372,Cham,Landkreis,Oberpfalz,285,188,-97,-34.0
+09373,Neumarkt i.d.OPf,Landkreis,Oberpfalz,209,149,-60,-28.7
+09374,Neustadt a.d.Waldnaab,Landkreis,Oberpfalz,235,139,-96,-40.9
+09375,Regensburg,Landkreis,Oberpfalz,315,227,-88,-27.9
+09376,Schwandorf,Landkreis,Oberpfalz,238,176,-62,-26.1
+09377,Tirschenreuth,Landkreis,Oberpfalz,121,58,-63,-52.1
+09461,Bamberg,Kreisfreie Stadt,Oberfranken,27,10,-17,-63.0
+09462,Bayreuth,Kreisfreie Stadt,Oberfranken,16,0,-16,-100.0
+09463,Coburg,Kreisfreie Stadt,Oberfranken,13,14,1,7.7
+09464,Hof,Kreisfreie Stadt,Oberfranken,15,9,-6,-40.0
+09471,Bamberg,Landkreis,Oberfranken,303,185,-118,-38.9
+09472,Bayreuth,Landkreis,Oberfranken,128,95,-33,-25.8
+09473,Coburg,Landkreis,Oberfranken,79,63,-16,-20.3
+09474,Forchheim,Landkreis,Oberfranken,102,66,-36,-35.3
+09475,Hof,Landkreis,Oberfranken,261,103,-158,-60.5
+09476,Kronach,Landkreis,Oberfranken,73,62,-11,-15.1
+09477,Kulmbach,Landkreis,Oberfranken,111,49,-62,-55.9
+09478,Lichtenfels,Landkreis,Oberfranken,93,56,-37,-39.8
+09479,Wunsiedel i.Fichtelgebirge,Landkreis,Oberfranken,112,55,-57,-50.9
+09561,Ansbach,Kreisfreie Stadt,Mittelfranken,14,28,14,100.0
+09562,Erlangen,Kreisfreie Stadt,Mittelfranken,14,13,-1,-7.1
+09563,Fürth,Kreisfreie Stadt,Mittelfranken,13,10,-3,-23.1
+09564,Nürnberg,Kreisfreie Stadt,Mittelfranken,85,50,-35,-41.2
+09565,Schwabach,Kreisfreie Stadt,Mittelfranken,6,12,6,100.0
+09571,Ansbach,Landkreis,Mittelfranken,243,222,-21,-8.6
+09572,Erlangen-Höchstadt,Landkreis,Mittelfranken,70,129,59,84.3
+09573,Fürth,Landkreis,Mittelfranken,77,43,-34,-44.2
+09574,Nürnberger Land,Landkreis,Mittelfranken,96,114,18,18.8
+09575,Neustadt a.d.Aisch-Bad Windsheim,Landkreis,Mittelfranken,155,142,-13,-8.4
+09576,Roth,Landkreis,Mittelfranken,184,53,-131,-71.2
+09577,Weißenburg-Gunzenhausen,Landkreis,Mittelfranken,142,29,-113,-79.6
+09661,Aschaffenburg,Kreisfreie Stadt,Unterfranken,27,28,1,3.7
+09662,Schweinfurt,Kreisfreie Stadt,Unterfranken,14,9,-5,-35.7
+09663,Würzburg,Kreisfreie Stadt,Unterfranken,21,26,5,23.8
+09671,Aschaffenburg,Landkreis,Unterfranken,129,121,-8,-6.2
+09672,Bad Kissingen,Landkreis,Unterfranken,180,110,-70,-38.9
+09673,Rhön-Grabfeld,Landkreis,Unterfranken,109,62,-47,-43.1
+09674,Haßberge,Landkreis,Unterfranken,131,96,-35,-26.7
+09675,Kitzingen,Landkreis,Unterfranken,190,88,-102,-53.7
+09676,Miltenberg,Landkreis,Unterfranken,95,98,3,3.2
+09677,Main-Spessart,Landkreis,Unterfranken,132,98,-34,-25.8
+09678,Schweinfurt,Landkreis,Unterfranken,135,137,2,1.5
+09679,Würzburg,Landkreis,Unterfranken,187,176,-11,-5.9
+09761,Augsburg,Kreisfreie Stadt,Schwaben,57,56,-1,-1.8
+09762,Kaufbeuren,Kreisfreie Stadt,Schwaben,19,8,-11,-57.9
+09763,Kempten (Allgäu),Kreisfreie Stadt,Schwaben,25,29,4,16.0
+09764,Memmingen,Kreisfreie Stadt,Schwaben,15,27,12,80.0
+09771,Aichach-Friedberg,Landkreis,Schwaben,118,105,-13,-11.0
+09772,Augsburg,Landkreis,Schwaben,283,211,-72,-25.4
+09773,Dillingen a.d.Donau,Landkreis,Schwaben,255,83,-172,-67.5
+09774,Günzburg,Landkreis,Schwaben,214,112,-102,-47.7
+09775,Neu-Ulm,Landkreis,Schwaben,107,59,-48,-44.9
+09776,Lindau (Bodensee),Landkreis,Schwaben,9,18,9,100.0
+09777,Ostallgäu,Landkreis,Schwaben,154,86,-68,-44.2
+09778,Unterallgäu,Landkreis,Schwaben,276,187,-89,-32.2
+09779,Donau-Ries,Landkreis,Schwaben,258,189,-69,-26.7
+09780,Oberallgäu,Landkreis,Schwaben,14,54,40,285.7

@@ -1,0 +1,193 @@
+jahr,kreisschluessel,kreis,typ,regierungsbezirk,bauland_kauffaelle,bauland_flaeche_1000m2,bauland_kaufsumme_1000eur,bauland_eur_m2,baureif_kauffaelle,baureif_flaeche_1000m2,baureif_kaufsumme_1000eur,baureif_eur_m2
+2022,09161,Ingolstadt,Kreisfreie Stadt,Oberbayern,39.0,44.0,36358.0,819.03,36.0,,,1131.67
+2022,09162,"München, Landeshauptstadt",Kreisfreie Stadt,Oberbayern,404.0,368.0,1640088.0,4460.34,346.0,295.0,1605021.0,5433.95
+2022,09163,Rosenheim,Kreisfreie Stadt,Oberbayern,15.0,25.0,12806.0,512.0,8.0,3.0,4362.0,1285.97
+2022,09171,Altötting,Landkreis,Oberbayern,160.0,417.0,65794.0,157.88,139.0,175.0,40478.0,231.49
+2022,09172,Berchtesgadener Land,Landkreis,Oberbayern,53.0,62.0,13533.0,218.45,48.0,53.0,12273.0,233.77
+2022,09173,Bad Tölz-Wolfratshausen,Landkreis,Oberbayern,81.0,67.0,59069.0,887.31,69.0,52.0,55877.0,1073.05
+2022,09174,Dachau,Landkreis,Oberbayern,86.0,114.0,67595.0,592.23,76.0,52.0,45793.0,875.52
+2022,09175,Ebersberg,Landkreis,Oberbayern,60.0,55.0,65585.0,1187.1,53.0,47.0,62475.0,1319.92
+2022,09176,Eichstätt,Landkreis,Oberbayern,264.0,281.0,75697.0,269.1,244.0,206.0,59577.0,288.99
+2022,09177,Erding,Landkreis,Oberbayern,170.0,645.0,123936.0,192.22,117.0,108.0,67474.0,624.11
+2022,09178,Freising,Landkreis,Oberbayern,136.0,111.0,80429.0,724.04,113.0,70.0,68188.0,976.35
+2022,09179,Fürstenfeldbruck,Landkreis,Oberbayern,76.0,63.0,47753.0,760.74,67.0,42.0,41701.0,981.94
+2022,09180,Garmisch-Partenkirchen,Landkreis,Oberbayern,35.0,44.0,32172.0,728.7,27.0,22.0,26133.0,1209.79
+2022,09181,Landsberg am Lech,Landkreis,Oberbayern,183.0,199.0,61309.0,308.66,156.0,94.0,52866.0,560.41
+2022,09182,Miesbach,Landkreis,Oberbayern,76.0,69.0,65797.0,953.24,71.0,64.0,64048.0,1007.34
+2022,09183,Mühldorf a.Inn,Landkreis,Oberbayern,150.0,240.0,42648.0,177.77,134.0,178.0,35092.0,197.21
+2022,09184,München,Landkreis,Oberbayern,75.0,67.0,154588.0,2324.03,72.0,49.0,113324.0,2295.64
+2022,09185,Neuburg-Schrobenhausen,Landkreis,Oberbayern,143.0,194.0,45739.0,235.42,122.0,100.0,30991.0,311.42
+2022,09186,Pfaffenhofen a.d.Ilm,Landkreis,Oberbayern,193.0,270.0,98482.0,364.27,155.0,104.0,60592.0,585.34
+2022,09187,Rosenheim,Landkreis,Oberbayern,139.0,162.0,87258.0,538.49,116.0,89.0,66565.0,748.83
+2022,09188,Starnberg,Landkreis,Oberbayern,19.0,18.0,22404.0,1224.72,18.0,,,1510.12
+2022,09189,Traunstein,Landkreis,Oberbayern,106.0,126.0,38203.0,302.6,69.0,59.0,30989.0,523.74
+2022,09190,Weilheim-Schongau,Landkreis,Oberbayern,107.0,309.0,106739.0,345.32,74.0,94.0,86464.0,924.56
+2022,09261,Landshut,Kreisfreie Stadt,Niederbayern,34.0,43.0,33229.0,768.96,32.0,,,833.28
+2022,09262,Passau,Kreisfreie Stadt,Niederbayern,42.0,61.0,40941.0,670.27,37.0,,,320.6
+2022,09263,Straubing,Kreisfreie Stadt,Niederbayern,36.0,115.0,16397.0,142.05,27.0,19.0,6502.0,335.75
+2022,09271,Deggendorf,Landkreis,Niederbayern,201.0,264.0,37856.0,143.38,179.0,153.0,27531.0,180.44
+2022,09272,Freyung-Grafenau,Landkreis,Niederbayern,25.0,38.0,2490.0,66.1,22.0,21.0,2104.0,98.71
+2022,09273,Kelheim,Landkreis,Niederbayern,245.0,395.0,68477.0,173.18,221.0,165.0,41858.0,253.83
+2022,09274,Landshut,Landkreis,Niederbayern,230.0,414.0,60417.0,145.89,191.0,139.0,39044.0,281.2
+2022,09275,Passau,Landkreis,Niederbayern,239.0,498.0,42130.0,84.57,194.0,212.0,26191.0,123.36
+2022,09276,Regen,Landkreis,Niederbayern,139.0,232.0,11394.0,49.21,124.0,,,81.7
+2022,09277,Rottal-Inn,Landkreis,Niederbayern,219.0,355.0,27182.0,76.51,189.0,193.0,21892.0,113.4
+2022,09278,Straubing-Bogen,Landkreis,Niederbayern,182.0,243.0,29246.0,120.48,167.0,156.0,20937.0,134.6
+2022,09279,Dingolfing-Landau,Landkreis,Niederbayern,118.0,244.0,34668.0,142.33,103.0,73.0,10271.0,140.14
+2022,09361,Amberg,Kreisfreie Stadt,Oberpfalz,47.0,63.0,8876.0,140.19,39.0,35.0,6795.0,192.01
+2022,09362,Regensburg,Kreisfreie Stadt,Oberpfalz,47.0,35.0,38672.0,1110.38,32.0,21.0,27996.0,1353.43
+2022,09363,Weiden i.d.OPf,Kreisfreie Stadt,Oberpfalz,15.0,18.0,4490.0,256.32,13.0,,,339.98
+2022,09371,Amberg-Sulzbach,Landkreis,Oberpfalz,162.0,240.0,19822.0,82.62,135.0,113.0,11697.0,103.66
+2022,09372,Cham,Landkreis,Oberpfalz,322.0,531.0,30952.0,58.26,285.0,346.0,23146.0,66.85
+2022,09373,Neumarkt i.d.OPf,Landkreis,Oberpfalz,236.0,434.0,34091.0,78.5,209.0,183.0,22476.0,123.01
+2022,09374,Neustadt a.d.Waldnaab,Landkreis,Oberpfalz,268.0,354.0,20729.0,58.48,235.0,221.0,16883.0,76.53
+2022,09375,Regensburg,Landkreis,Oberpfalz,332.0,270.0,73946.0,273.74,315.0,215.0,67512.0,314.16
+2022,09376,Schwandorf,Landkreis,Oberpfalz,298.0,679.0,62320.0,91.85,238.0,218.0,32989.0,151.15
+2022,09377,Tirschenreuth,Landkreis,Oberpfalz,152.0,398.0,19664.0,49.36,121.0,,,59.4
+2022,09461,Bamberg,Kreisfreie Stadt,Oberfranken,30.0,86.0,29833.0,348.74,27.0,80.0,28918.0,361.02
+2022,09462,Bayreuth,Kreisfreie Stadt,Oberfranken,22.0,90.0,11572.0,128.57,16.0,14.0,5053.0,350.1
+2022,09463,Coburg,Kreisfreie Stadt,Oberfranken,16.0,31.0,3355.0,109.34,13.0,,,163.44
+2022,09464,Hof,Kreisfreie Stadt,Oberfranken,22.0,74.0,5270.0,70.96,15.0,44.0,3532.0,80.15
+2022,09471,Bamberg,Landkreis,Oberfranken,406.0,641.0,52683.0,82.22,303.0,309.0,37608.0,121.59
+2022,09472,Bayreuth,Landkreis,Oberfranken,151.0,252.0,17412.0,69.18,128.0,136.0,12177.0,89.65
+2022,09473,Coburg,Landkreis,Oberfranken,113.0,225.0,10601.0,47.2,79.0,88.0,5383.0,60.86
+2022,09474,Forchheim,Landkreis,Oberfranken,111.0,119.0,23929.0,201.16,102.0,94.0,20934.0,222.89
+2022,09475,Hof,Landkreis,Oberfranken,289.0,345.0,14123.0,40.91,261.0,246.0,12180.0,49.55
+2022,09476,Kronach,Landkreis,Oberfranken,81.0,92.0,3967.0,42.9,73.0,,,41.44
+2022,09477,Kulmbach,Landkreis,Oberfranken,131.0,262.0,18023.0,68.84,111.0,108.0,8693.0,80.71
+2022,09478,Lichtenfels,Landkreis,Oberfranken,118.0,203.0,12914.0,63.64,93.0,81.0,8124.0,100.24
+2022,09479,Wunsiedel i.Fichtelgebirge,Landkreis,Oberfranken,131.0,258.0,7428.0,28.74,112.0,103.0,4079.0,39.63
+2022,09561,Ansbach,Kreisfreie Stadt,Mittelfranken,19.0,150.0,15306.0,102.06,14.0,14.0,2061.0,152.15
+2022,09562,Erlangen,Kreisfreie Stadt,Mittelfranken,19.0,30.0,19382.0,641.32,14.0,,,579.31
+2022,09563,Fürth,Kreisfreie Stadt,Mittelfranken,20.0,25.0,15150.0,598.42,13.0,13.0,10941.0,859.59
+2022,09564,Nürnberg,Kreisfreie Stadt,Mittelfranken,98.0,166.0,153779.0,923.9,85.0,,,1205.53
+2022,09565,Schwabach,Kreisfreie Stadt,Mittelfranken,6.0,4.0,2224.0,585.85,6.0,4.0,2224.0,585.85
+2022,09571,Ansbach,Landkreis,Mittelfranken,272.0,385.0,27514.0,71.52,243.0,193.0,20499.0,105.99
+2022,09572,Erlangen-Höchstadt,Landkreis,Mittelfranken,79.0,89.0,20912.0,233.97,70.0,60.0,17306.0,289.07
+2022,09573,Fürth,Landkreis,Mittelfranken,81.0,61.0,27977.0,456.43,77.0,54.0,26232.0,488.77
+2022,09574,Nürnberger Land,Landkreis,Mittelfranken,144.0,360.0,73903.0,205.21,96.0,,,404.66
+2022,09575,Neustadt a.d.Aisch-Bad Windsheim,Landkreis,Mittelfranken,192.0,311.0,17152.0,55.08,155.0,144.0,12673.0,87.86
+2022,09576,Roth,Landkreis,Mittelfranken,205.0,208.0,47832.0,230.47,184.0,124.0,34839.0,281.7
+2022,09577,Weißenburg-Gunzenhausen,Landkreis,Mittelfranken,159.0,184.0,17000.0,92.59,142.0,137.0,15088.0,109.75
+2022,09661,Aschaffenburg,Kreisfreie Stadt,Unterfranken,27.0,13.0,10694.0,846.21,27.0,13.0,10694.0,846.21
+2022,09662,Schweinfurt,Kreisfreie Stadt,Unterfranken,17.0,40.0,7261.0,179.63,14.0,15.0,5577.0,379.88
+2022,09663,Würzburg,Kreisfreie Stadt,Unterfranken,30.0,59.0,12883.0,217.62,21.0,16.0,9138.0,563.52
+2022,09671,Aschaffenburg,Landkreis,Unterfranken,149.0,121.0,31189.0,257.83,129.0,77.0,25049.0,325.08
+2022,09672,Bad Kissingen,Landkreis,Unterfranken,213.0,558.0,39824.0,71.41,180.0,170.0,10238.0,60.12
+2022,09673,Rhön-Grabfeld,Landkreis,Unterfranken,130.0,188.0,7617.0,40.47,109.0,94.0,4609.0,49.05
+2022,09674,Haßberge,Landkreis,Unterfranken,161.0,225.0,9859.0,43.87,131.0,118.0,7071.0,60.11
+2022,09675,Kitzingen,Landkreis,Unterfranken,205.0,206.0,22278.0,108.02,190.0,154.0,19904.0,129.38
+2022,09676,Miltenberg,Landkreis,Unterfranken,134.0,157.0,25802.0,164.43,95.0,74.0,18526.0,248.73
+2022,09677,Main-Spessart,Landkreis,Unterfranken,172.0,289.0,20934.0,72.51,132.0,126.0,9194.0,73.2
+2022,09678,Schweinfurt,Landkreis,Unterfranken,164.0,229.0,16629.0,72.68,135.0,111.0,12074.0,108.29
+2022,09679,Würzburg,Landkreis,Unterfranken,208.0,215.0,34126.0,158.84,187.0,128.0,28611.0,222.79
+2022,09761,Augsburg,Kreisfreie Stadt,Schwaben,65.0,96.0,78172.0,815.46,57.0,,,1392.31
+2022,09762,Kaufbeuren,Kreisfreie Stadt,Schwaben,19.0,14.0,4195.0,290.88,19.0,14.0,4195.0,290.88
+2022,09763,Kempten (Allgäu),Kreisfreie Stadt,Schwaben,26.0,20.0,8723.0,444.05,25.0,,,516.73
+2022,09764,Memmingen,Kreisfreie Stadt,Schwaben,15.0,12.0,3476.0,284.93,15.0,12.0,3476.0,284.93
+2022,09771,Aichach-Friedberg,Landkreis,Schwaben,154.0,225.0,62346.0,276.9,118.0,98.0,48525.0,494.92
+2022,09772,Augsburg,Landkreis,Schwaben,329.0,422.0,100907.0,239.21,283.0,219.0,69150.0,316.01
+2022,09773,Dillingen a.d.Donau,Landkreis,Schwaben,291.0,325.0,37594.0,115.51,255.0,202.0,29864.0,147.81
+2022,09774,Günzburg,Landkreis,Schwaben,249.0,379.0,38225.0,100.97,214.0,,,140.4
+2022,09775,Neu-Ulm,Landkreis,Schwaben,130.0,170.0,33401.0,197.0,107.0,85.0,24731.0,291.91
+2022,09776,Lindau (Bodensee),Landkreis,Schwaben,44.0,49.0,9946.0,201.2,9.0,5.0,1246.0,258.87
+2022,09777,Ostallgäu,Landkreis,Schwaben,190.0,257.0,36435.0,141.92,154.0,123.0,27402.0,223.22
+2022,09778,Unterallgäu,Landkreis,Schwaben,303.0,354.0,43138.0,121.73,276.0,196.0,35606.0,181.78
+2022,09779,Donau-Ries,Landkreis,Schwaben,284.0,327.0,30061.0,91.93,258.0,219.0,25209.0,115.0
+2022,09780,Oberallgäu,Landkreis,Schwaben,115.0,102.0,23990.0,235.86,14.0,8.0,4202.0,498.19
+2024,09161,Ingolstadt,Kreisfreie Stadt,Oberbayern,29.0,33.0,18165.0,548.76,26.0,17.0,15694.0,905.94
+2024,09162,"München, Landeshauptstadt",Kreisfreie Stadt,Oberbayern,332.0,405.0,757659.0,1873.06,301.0,346.0,737990.0,2135.93
+2024,09163,Rosenheim,Kreisfreie Stadt,Oberbayern,16.0,25.0,10592.0,429.69,10.0,5.0,6245.0,1170.56
+2024,09171,Altötting,Landkreis,Oberbayern,78.0,108.0,21473.0,198.86,68.0,62.0,16977.0,275.47
+2024,09172,Berchtesgadener Land,Landkreis,Oberbayern,33.0,24.0,7542.0,318.75,27.0,,,462.27
+2024,09173,Bad Tölz-Wolfratshausen,Landkreis,Oberbayern,48.0,35.0,23298.0,659.94,41.0,21.0,19379.0,903.85
+2024,09174,Dachau,Landkreis,Oberbayern,65.0,70.0,29088.0,417.43,57.0,31.0,24302.0,782.47
+2024,09175,Ebersberg,Landkreis,Oberbayern,36.0,122.0,46292.0,380.6,30.0,,,1019.27
+2024,09176,Eichstätt,Landkreis,Oberbayern,219.0,199.0,62761.0,314.88,197.0,121.0,46558.0,385.29
+2024,09177,Erding,Landkreis,Oberbayern,156.0,589.0,112061.0,190.18,112.0,126.0,45435.0,360.81
+2024,09178,Freising,Landkreis,Oberbayern,119.0,96.0,48651.0,504.63,109.0,61.0,37108.0,606.4
+2024,09179,Fürstenfeldbruck,Landkreis,Oberbayern,93.0,63.0,50805.0,807.72,84.0,49.0,46088.0,934.96
+2024,09180,Garmisch-Partenkirchen,Landkreis,Oberbayern,58.0,131.0,50013.0,381.0,47.0,32.0,35170.0,1092.18
+2024,09181,Landsberg am Lech,Landkreis,Oberbayern,112.0,95.0,34621.0,366.11,102.0,66.0,31075.0,472.36
+2024,09182,Miesbach,Landkreis,Oberbayern,50.0,44.0,31564.0,720.14,43.0,27.0,27173.0,997.77
+2024,09183,Mühldorf a.Inn,Landkreis,Oberbayern,95.0,88.0,25506.0,289.35,87.0,58.0,21275.0,369.09
+2024,09184,München,Landkreis,Oberbayern,59.0,101.0,155762.0,1539.04,54.0,76.0,122838.0,1614.78
+2024,09185,Neuburg-Schrobenhausen,Landkreis,Oberbayern,141.0,123.0,34013.0,277.05,125.0,86.0,29222.0,339.25
+2024,09186,Pfaffenhofen a.d.Ilm,Landkreis,Oberbayern,124.0,130.0,45664.0,350.9,108.0,68.0,31601.0,467.65
+2024,09187,Rosenheim,Landkreis,Oberbayern,124.0,194.0,82661.0,425.82,112.0,75.0,54469.0,722.88
+2024,09188,Starnberg,Landkreis,Oberbayern,42.0,39.0,41379.0,1051.46,37.0,23.0,33260.0,1428.01
+2024,09189,Traunstein,Landkreis,Oberbayern,93.0,83.0,35444.0,424.83,87.0,66.0,32929.0,497.52
+2024,09190,Weilheim-Schongau,Landkreis,Oberbayern,83.0,117.0,42907.0,367.1,71.0,61.0,37081.0,603.61
+2024,09261,Landshut,Kreisfreie Stadt,Niederbayern,32.0,92.0,31232.0,338.82,24.0,27.0,23396.0,863.05
+2024,09262,Passau,Kreisfreie Stadt,Niederbayern,18.0,20.0,6189.0,308.18,17.0,,,405.46
+2024,09263,Straubing,Kreisfreie Stadt,Niederbayern,30.0,56.0,16596.0,296.97,23.0,17.0,8916.0,519.44
+2024,09271,Deggendorf,Landkreis,Niederbayern,144.0,305.0,33889.0,111.15,130.0,105.0,17329.0,165.23
+2024,09272,Freyung-Grafenau,Landkreis,Niederbayern,84.0,92.0,7560.0,81.89,75.0,,,90.59
+2024,09273,Kelheim,Landkreis,Niederbayern,157.0,187.0,39759.0,212.36,135.0,109.0,29983.0,275.48
+2024,09274,Landshut,Landkreis,Niederbayern,145.0,153.0,34192.0,223.57,124.0,91.0,29050.0,317.57
+2024,09275,Passau,Landkreis,Niederbayern,175.0,362.0,32599.0,90.09,148.0,142.0,17540.0,123.87
+2024,09276,Regen,Landkreis,Niederbayern,62.0,79.0,7271.0,92.56,54.0,52.0,5556.0,106.33
+2024,09277,Rottal-Inn,Landkreis,Niederbayern,166.0,221.0,17948.0,81.28,141.0,137.0,14051.0,102.47
+2024,09278,Straubing-Bogen,Landkreis,Niederbayern,147.0,197.0,26903.0,136.82,127.0,102.0,16813.0,164.15
+2024,09279,Dingolfing-Landau,Landkreis,Niederbayern,152.0,176.0,19682.0,112.0,139.0,133.0,16253.0,122.35
+2024,09361,Amberg,Kreisfreie Stadt,Oberpfalz,30.0,30.0,5540.0,187.67,28.0,,,244.78
+2024,09362,Regensburg,Kreisfreie Stadt,Oberpfalz,29.0,53.0,42586.0,808.52,21.0,25.0,28666.0,1157.97
+2024,09363,Weiden i.d.OPf,Kreisfreie Stadt,Oberpfalz,16.0,15.0,3194.0,218.81,13.0,,,263.96
+2024,09371,Amberg-Sulzbach,Landkreis,Oberpfalz,133.0,169.0,17692.0,104.47,122.0,117.0,14781.0,126.03
+2024,09372,Cham,Landkreis,Oberpfalz,225.0,326.0,21292.0,65.22,188.0,,,91.93
+2024,09373,Neumarkt i.d.OPf,Landkreis,Oberpfalz,179.0,347.0,34545.0,99.44,149.0,125.0,25744.0,205.53
+2024,09374,Neustadt a.d.Waldnaab,Landkreis,Oberpfalz,154.0,212.0,11750.0,55.51,139.0,112.0,9913.0,88.56
+2024,09375,Regensburg,Landkreis,Oberpfalz,248.0,312.0,62835.0,201.23,227.0,148.0,50021.0,337.77
+2024,09376,Schwandorf,Landkreis,Oberpfalz,206.0,316.0,25570.0,80.99,176.0,142.0,21138.0,149.01
+2024,09377,Tirschenreuth,Landkreis,Oberpfalz,73.0,131.0,5146.0,39.26,58.0,51.0,2838.0,55.72
+2024,09461,Bamberg,Kreisfreie Stadt,Oberfranken,13.0,16.0,5081.0,321.17,10.0,14.0,4847.0,344.78
+2024,09462,Bayreuth,Kreisfreie Stadt,Oberfranken,40.0,74.0,33327.0,448.72,0.0,0.0,0.0,
+2024,09463,Coburg,Kreisfreie Stadt,Oberfranken,19.0,28.0,4069.0,144.67,14.0,16.0,2885.0,180.09
+2024,09464,Hof,Kreisfreie Stadt,Oberfranken,17.0,81.0,6139.0,75.63,9.0,45.0,3643.0,81.81
+2024,09471,Bamberg,Landkreis,Oberfranken,234.0,355.0,42571.0,119.91,185.0,147.0,28590.0,194.15
+2024,09472,Bayreuth,Landkreis,Oberfranken,104.0,193.0,14722.0,76.27,95.0,80.0,8016.0,100.59
+2024,09473,Coburg,Landkreis,Oberfranken,77.0,161.0,7130.0,44.29,63.0,57.0,4735.0,83.43
+2024,09474,Forchheim,Landkreis,Oberfranken,74.0,90.0,17274.0,191.67,66.0,50.0,14896.0,300.53
+2024,09475,Hof,Landkreis,Oberfranken,127.0,221.0,6315.0,28.54,103.0,85.0,3770.0,44.1
+2024,09476,Kronach,Landkreis,Oberfranken,67.0,85.0,4354.0,50.94,62.0,61.0,3391.0,55.7
+2024,09477,Kulmbach,Landkreis,Oberfranken,62.0,124.0,6665.0,53.78,49.0,48.0,3849.0,79.7
+2024,09478,Lichtenfels,Landkreis,Oberfranken,69.0,91.0,8010.0,88.08,56.0,49.0,6335.0,130.57
+2024,09479,Wunsiedel i.Fichtelgebirge,Landkreis,Oberfranken,70.0,127.0,6032.0,47.39,55.0,55.0,3601.0,65.36
+2024,09561,Ansbach,Kreisfreie Stadt,Mittelfranken,31.0,55.0,8941.0,163.36,28.0,,,202.62
+2024,09562,Erlangen,Kreisfreie Stadt,Mittelfranken,13.0,7.0,6181.0,844.76,13.0,7.0,6181.0,844.76
+2024,09563,Fürth,Kreisfreie Stadt,Mittelfranken,15.0,21.0,12331.0,579.57,10.0,8.0,6931.0,882.69
+2024,09564,Nürnberg,Kreisfreie Stadt,Mittelfranken,57.0,75.0,64728.0,865.04,50.0,49.0,53426.0,1100.02
+2024,09565,Schwabach,Kreisfreie Stadt,Mittelfranken,14.0,18.0,6475.0,353.94,12.0,,,464.25
+2024,09571,Ansbach,Landkreis,Mittelfranken,244.0,260.0,21926.0,84.27,222.0,169.0,18411.0,108.92
+2024,09572,Erlangen-Höchstadt,Landkreis,Mittelfranken,141.0,126.0,45571.0,360.29,129.0,86.0,39904.0,464.47
+2024,09573,Fürth,Landkreis,Mittelfranken,55.0,55.0,12933.0,236.28,43.0,25.0,10260.0,409.78
+2024,09574,Nürnberger Land,Landkreis,Mittelfranken,147.0,254.0,62522.0,245.68,114.0,74.0,28284.0,379.91
+2024,09575,Neustadt a.d.Aisch-Bad Windsheim,Landkreis,Mittelfranken,165.0,286.0,26884.0,94.15,142.0,104.0,14048.0,135.42
+2024,09576,Roth,Landkreis,Mittelfranken,62.0,79.0,14875.0,187.57,53.0,57.0,12914.0,227.04
+2024,09577,Weißenburg-Gunzenhausen,Landkreis,Mittelfranken,31.0,27.0,2447.0,91.8,29.0,,,107.51
+2024,09661,Aschaffenburg,Kreisfreie Stadt,Unterfranken,28.0,15.0,10516.0,692.31,28.0,15.0,10516.0,692.31
+2024,09662,Schweinfurt,Kreisfreie Stadt,Unterfranken,15.0,22.0,3107.0,141.69,9.0,5.0,1682.0,333.26
+2024,09663,Würzburg,Kreisfreie Stadt,Unterfranken,39.0,112.0,34296.0,307.41,26.0,14.0,7028.0,507.11
+2024,09671,Aschaffenburg,Landkreis,Unterfranken,135.0,96.0,24308.0,252.35,121.0,73.0,22250.0,305.03
+2024,09672,Bad Kissingen,Landkreis,Unterfranken,126.0,200.0,10692.0,53.56,110.0,87.0,6321.0,72.39
+2024,09673,Rhön-Grabfeld,Landkreis,Unterfranken,70.0,77.0,4264.0,55.06,62.0,55.0,3693.0,67.26
+2024,09674,Haßberge,Landkreis,Unterfranken,106.0,124.0,7736.0,62.43,96.0,94.0,6762.0,71.86
+2024,09675,Kitzingen,Landkreis,Unterfranken,97.0,237.0,16281.0,68.84,88.0,60.0,9705.0,161.0
+2024,09676,Miltenberg,Landkreis,Unterfranken,122.0,147.0,25198.0,171.97,98.0,71.0,14506.0,203.17
+2024,09677,Main-Spessart,Landkreis,Unterfranken,108.0,100.0,10218.0,101.81,98.0,68.0,8384.0,122.46
+2024,09678,Schweinfurt,Landkreis,Unterfranken,145.0,126.0,15620.0,123.79,137.0,95.0,13415.0,141.21
+2024,09679,Würzburg,Landkreis,Unterfranken,201.0,194.0,31501.0,162.52,176.0,107.0,26105.0,243.9
+2024,09761,Augsburg,Kreisfreie Stadt,Schwaben,61.0,129.0,67456.0,523.55,56.0,43.0,42599.0,989.8
+2024,09762,Kaufbeuren,Kreisfreie Stadt,Schwaben,9.0,7.0,3172.0,445.94,8.0,,,451.02
+2024,09763,Kempten (Allgäu),Kreisfreie Stadt,Schwaben,31.0,20.0,9517.0,486.36,29.0,,,499.13
+2024,09764,Memmingen,Kreisfreie Stadt,Schwaben,27.0,194.0,6415.0,33.09,27.0,194.0,6415.0,33.09
+2024,09771,Aichach-Friedberg,Landkreis,Schwaben,115.0,96.0,30169.0,315.63,105.0,59.0,26158.0,440.02
+2024,09772,Augsburg,Landkreis,Schwaben,244.0,254.0,76100.0,299.25,211.0,139.0,57793.0,414.67
+2024,09773,Dillingen a.d.Donau,Landkreis,Schwaben,100.0,124.0,14575.0,117.71,83.0,68.0,9745.0,143.88
+2024,09774,Günzburg,Landkreis,Schwaben,131.0,179.0,21948.0,122.38,112.0,84.0,13790.0,164.72
+2024,09775,Neu-Ulm,Landkreis,Schwaben,79.0,155.0,20732.0,133.66,59.0,,,277.18
+2024,09776,Lindau (Bodensee),Landkreis,Schwaben,30.0,61.0,11392.0,187.16,18.0,31.0,6874.0,218.9
+2024,09777,Ostallgäu,Landkreis,Schwaben,121.0,232.0,23267.0,100.31,86.0,100.0,16429.0,163.92
+2024,09778,Unterallgäu,Landkreis,Schwaben,214.0,224.0,36717.0,163.87,187.0,141.0,26184.0,186.18
+2024,09779,Donau-Ries,Landkreis,Schwaben,221.0,381.0,39703.0,104.11,189.0,164.0,25990.0,158.56
+2024,09780,Oberallgäu,Landkreis,Schwaben,99.0,103.0,31155.0,302.44,54.0,30.0,9925.0,335.91

@@ -1,0 +1,11 @@
+{% if site.google_analytics %}
+<!-- Google Analytics 4: wird erst nach Einwilligung über Usercentrics ausgeführt.
+     data-usercentrics muss exakt dem Namen des Dienstes in Usercentrics entsprechen. -->
+<script type="text/plain" data-usercentrics="Google Analytics" src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}" async></script>
+<script type="text/plain" data-usercentrics="Google Analytics">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.google_analytics }}');
+</script>
+{% endif %}
