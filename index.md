@@ -11,8 +11,7 @@ Ich bin Ingenieurin mit Abschluss in Vermessungswesen und vier Jahren Berufserfa
 Meine fachlichen Schwerpunkte liegen in der Arbeit mit Geodaten und GIS, ergänzt durch aktuelle Weiterbildungen in Python, SQL und Power BI.
   </p>
   <p>
-  <b>Lebenslauf</b>: 
-  <a href="http://rxresu.me/kammerzell/datenanalyst" title="Lebenslauf als Webseite öffnen…" target="_blank">Web</a>
+  <a href="/lebenslauf/">Lebenslauf ansehen</a>
   </p>
   </div>
 </div>
@@ -177,7 +176,7 @@ Darstellung von Gemeinden in Bayern mit den höchsten Unfallzahlen und deren Ent
  
    [DataCamp](https://www.datacamp.com/portfolio/nkmzl), 2025
 
- - **Abschluss als Dipl. Vermessungsingenieur**
+ - **Diplom-Bergbauingenieurin für Vermessungswesen**
  
    Nationale Polytechnische Forschungsuniversität Perm, 2010
 
