@@ -6,11 +6,12 @@
   function gtag(){dataLayer.push(arguments);}
   // Läuft erst nach Einwilligung: Statistik erlaubt, Werbung nie
   gtag('consent', 'default', {
-    analytics_storage: 'granted',
+    analytics_storage: 'denied',
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied'
   });
+  gtag('consent', 'update', { analytics_storage: 'granted' });
   gtag('js', new Date());
   gtag('config', '{{ site.google_analytics }}', {
     cookie_domain: location.hostname,

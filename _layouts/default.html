@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <link rel="stylesheet" href="/assets/cookieconsent/cookieconsent.css">
     <script defer src="/assets/cookieconsent/cookieconsent.umd.js"></script>
-    <script defer src="/assets/cookieconsent/config.js"></script>
+    <script defer src="/assets/cookieconsent/config.js?v={{ site.github.build_revision }}"></script>
     {% include head-custom.html %}
     <link rel="icon" href="/favicon.png">
   </head>

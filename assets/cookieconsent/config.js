@@ -4,7 +4,11 @@ CookieConsent.run({
     necessary: { enabled: true, readOnly: true },
     analytics: {
       autoClear: {
-        cookies: [{ name: /^_ga/ }],
+        cookies: [
+          { name: /^_ga/ },
+          { name: /^_ga/, domain: 'geo.kmzl.de' },
+          { name: /^_ga/, domain: 'kmzl.de' }
+        ],
         reloadPage: true
       }
     }
