@@ -22,7 +22,7 @@ Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, I
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist die sichere und zuverlässige Bereitstellung der Website. Dabei können Daten in die USA übertragen werden. GitHub nimmt am EU-US Data Privacy Framework teil. Mehr dazu: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-Die Website wird außerdem über das Netzwerk der Cloudflare, Inc. (USA) ausgeliefert. Cloudflare verarbeitet dabei Ihre IP-Adresse sowie technische Angaben zu Ihrer Anfrage, um die Website schnell und sicher bereitzustellen und Angriffe abzuwehren. Zusätzlich misst Cloudflare Web Analytics die Zahl der Aufrufe und die Ladezeiten. Nach Angaben von Cloudflare werden dafür keine Cookies gesetzt.
+Die Website wird außerdem über das Netzwerk der Cloudflare, Inc. (USA) ausgeliefert. Cloudflare verarbeitet dabei Ihre IP-Adresse sowie technische Angaben zu Ihrer Anfrage, um die Website schnell und sicher bereitzustellen und Angriffe abzuwehren. Bei Besuchen von außerhalb der EU misst zusätzlich Cloudflare Web Analytics die Zahl der Aufrufe und die Ladezeiten. Nach Angaben von Cloudflare werden dafür keine Cookies gesetzt.
 
 Rechtsgrundlage ist auch hier Art. 6 Abs. 1 lit. f DSGVO. Cloudflare nimmt am EU-US Data Privacy Framework teil. Mehr dazu: [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/de-de/privacypolicy/).
 
