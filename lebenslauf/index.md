@@ -70,6 +70,7 @@ permalink: /lebenslauf/
 
 - **QGIS, Esri ArcGIS Pro, MapInfo:** Räumliche Analyse von Vektor- und Rasterdaten
 - **Python (pandas, GeoPandas), SQL:** Grundkenntnisse in Datenverarbeitung und -analyse
+- **Power BI:** Interaktive Dashboards
 - **Geodatenbanken:** Grundkenntnisse in PostgreSQL, PostGIS
 - **Geodateninfrastrukturen:** GDI-DE, INSPIRE, OGC-Dienste (WMS/WFS), AAA-Datenmodell
 - **WebGIS / Webmapping:** QGIS Cloud, qgis2web
