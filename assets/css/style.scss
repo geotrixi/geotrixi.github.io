@@ -2,3 +2,13 @@
 ---
 
 @import "cayman-lokal";
+
+// Einwilligungsbanner in den Farben der Website
+#cc-main {
+  --cc-font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --cc-btn-primary-bg: #155799;
+  --cc-btn-primary-border-color: #155799;
+  --cc-btn-primary-hover-bg: #0f3f70;
+  --cc-btn-primary-hover-border-color: #0f3f70;
+  --cc-toggle-on-bg: #155799;
+}

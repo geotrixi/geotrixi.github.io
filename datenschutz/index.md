@@ -28,13 +28,13 @@ Rechtsgrundlage ist auch hier Art. 6 Abs. 1 lit. f DSGVO. Cloudflare nimmt am EU
 
 ## 3. Verwaltung der Einwilligung
 
-Für die Abfrage und Speicherung Ihrer Einwilligung nutze ich die Consent-Management-Plattform der Usercentrics GmbH, München. Verarbeitet werden dabei insbesondere Ihre Auswahl, der Zeitpunkt sowie technische Angaben zu Gerät und Browser. Ihre Auswahl wird in Ihrem Browser gespeichert.
+Beim ersten Besuch werden Sie gefragt, ob Google Analytics verwendet werden darf. Ihre Auswahl wird in Ihrem Browser im Cookie „cc_cookie“ gespeichert, höchstens sechs Monate lang. Das Banner liegt auf dieser Website selbst. Ein externer Anbieter ist daran nicht beteiligt.
 
-Rechtsgrundlagen sind Art. 6 Abs. 1 lit. c DSGVO (Nachweis der Einwilligung) und § 25 Abs. 2 Nr. 2 TDDDG. Mehr dazu: [Datenschutzerklärung von Usercentrics](https://usercentrics.com/de/datenschutzerklarung/).
+Rechtsgrundlagen sind § 25 Abs. 2 Nr. 2 TDDDG und Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist, Ihre Entscheidung zu beachten.
 
 ## 4. Google Analytics 4
 
-Wenn Sie einwilligen, verwendet diese Website Google Analytics 4, einen Webanalysedienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Bei Besuchen aus der EU wird der Dienst ohne Ihre Einwilligung nicht geladen.
+Wenn Sie einwilligen, verwendet diese Website Google Analytics 4, einen Webanalysedienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Ohne Ihre Einwilligung wird der Dienst nicht geladen.
 
 - **Zweck:** Ich möchte verstehen, wie die Website genutzt wird, und sie verbessern.
 - **Daten:** aufgerufene Seiten, Zeitpunkt und Dauer des Besuchs, ungefährer Standort, Angaben zu Gerät und Browser, verweisende Seite und eine zufällig erzeugte Kennung in Cookies. Nach Angaben von Google speichert Google Analytics 4 keine IP-Adressen.
@@ -44,7 +44,7 @@ Wenn Sie einwilligen, verwendet diese Website Google Analytics 4, einen Webanaly
 
 Mehr dazu: [Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de).
 
-**Einwilligung widerrufen:** Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft in den <a href="#" onclick="if (window.UC_UI) { UC_UI.showSecondLayer(); } return false;">Datenschutz-Einstellungen</a> widerrufen.
+**Einwilligung widerrufen:** Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft in den <a href="#" data-cc="show-preferencesModal">Datenschutz-Einstellungen</a> widerrufen.
 
 ## 5. Eingebettete Webkarte
 

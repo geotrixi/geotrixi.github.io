@@ -6,7 +6,7 @@
 ## High-level architecture
 - GitHub Pages/Jekyll site configured by `_config.yml` (remote theme `pages-themes/cayman@v0.2.0`, site title/description, analytics).
 - The main page content lives in `index.md`, which mixes Markdown and inline HTML for layout and content.
-- `_layouts/default.html` overrides the theme layout and loads the theme CSS, adds a Usercentrics script, and sets the favicon.
+- `_layouts/default.html` overrides the theme layout and loads the theme CSS, loads the self-hosted consent banner (`assets/cookieconsent/`), and sets the favicon.
 - Styling customization is minimal: `assets/css/style.scss` only imports the selected theme.
 - `project-webmap/` is a standalone static HTML page with inline CSS and its own assets; it embeds an external QGIS Cloud map.
 - Static assets are organized in `img/`, `downloads/`, and `project-webmap/` (with its own SVGs).
