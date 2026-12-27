@@ -16,11 +16,15 @@ Luitpoldstr. 19<br>
 Deutschland<br>
 E-Mail: [n+geo@kmzl.de](mailto:n+geo@kmzl.de)
 
-## 2. Hosting
+## 2. Hosting und Auslieferung
 
 Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc. (USA) und der GitHub B.V. (Niederlande). Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, und speichert sie zu Sicherheitszwecken. Ich selbst habe keinen Zugriff auf diese Protokolldaten.
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist die sichere und zuverlässige Bereitstellung der Website. Dabei können Daten in die USA übertragen werden. GitHub nimmt am EU-US Data Privacy Framework teil. Mehr dazu: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+
+Die Website wird außerdem über das Netzwerk der Cloudflare, Inc. (USA) ausgeliefert. Cloudflare verarbeitet dabei Ihre IP-Adresse sowie technische Angaben zu Ihrer Anfrage, um die Website schnell und sicher bereitzustellen und Angriffe abzuwehren. Zusätzlich misst Cloudflare Web Analytics die Zahl der Aufrufe und die Ladezeiten. Nach Angaben von Cloudflare werden dafür keine Cookies gesetzt.
+
+Rechtsgrundlage ist auch hier Art. 6 Abs. 1 lit. f DSGVO. Cloudflare nimmt am EU-US Data Privacy Framework teil. Mehr dazu: [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/de-de/privacypolicy/).
 
 ## 3. Verwaltung der Einwilligung
 
@@ -30,7 +34,7 @@ Rechtsgrundlagen sind Art. 6 Abs. 1 lit. c DSGVO (Nachweis der Einwilligung) und
 
 ## 4. Google Analytics 4
 
-Wenn Sie einwilligen, verwendet diese Website Google Analytics 4, einen Webanalysedienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Ohne Ihre Einwilligung wird der Dienst nicht geladen.
+Wenn Sie einwilligen, verwendet diese Website Google Analytics 4, einen Webanalysedienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Bei Besuchen aus der EU wird der Dienst ohne Ihre Einwilligung nicht geladen.
 
 - **Zweck:** Ich möchte verstehen, wie die Website genutzt wird, und sie verbessern.
 - **Daten:** aufgerufene Seiten, Zeitpunkt und Dauer des Besuchs, ungefährer Standort, Angaben zu Gerät und Browser, verweisende Seite und eine zufällig erzeugte Kennung in Cookies. Nach Angaben von Google speichert Google Analytics 4 keine IP-Adressen.
