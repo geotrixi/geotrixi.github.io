@@ -8,6 +8,8 @@ permalink: /lebenslauf/
 
 [← Zurück zur Startseite](/)
 
+[Lebenslauf als PDF](/downloads/Lebenslauf_Natalie_Kammerzell.pdf)
+
 ## Kurzprofil
 
 <p>Ingenieurin mit abgeschlossenem Studium im Vermessungswesen und vier Jahren Berufserfahrung im GIS- und Katasterwesen. Fundierte Erfahrung in der Bearbeitung, Analyse und Aufbereitung von Geodaten, der Erstellung von Karten und technischen Planunterlagen sowie von Katasterunterlagen für Energie- und Eisenbahninfrastrukturprojekte. Kenntnisse in statistischer und räumlicher Datenanalyse (u. a. Regressionsanalyse, räumliche Interpolation). Gute Kenntnisse in QGIS sowie praktische Erfahrung mit Esri ArcGIS Pro und WebGIS (QGIS Cloud, qgis2web). Grundkenntnisse in SQL, PostgreSQL/PostGIS und Python (pandas, GeoPandas) aus Weiterbildungen. Aktuelle Weiterbildung im KI-gestützten Arbeiten mit Claude Code.</p>
@@ -33,13 +35,13 @@ permalink: /lebenslauf/
 <p><small>10/2025 – heute · Runder Tisch GIS e. V., München</small></p>
 <ul><li>Praktische Geodatenanalyse in Esri ArcGIS Pro</li></ul>
 
-<h3>QGIS – Grund- und Aufbaukurs</h3>
-<p><small>12/2025 – 02/2026 · cimdata Bildungsakademie GmbH</small></p>
-<ul><li>Räumliche Analyse, Kartografie und Webmapping</li><li>Abschluss mit zwei Projektarbeiten (jeweils mit 100 % bewertet)</li></ul>
-
 <h3>Data Science, Analytics & KI (online)</h3>
 <p><small>01/2025 – heute · DataCamp</small></p>
 <ul><li>Datenanalyse und Visualisierung mit Python (pandas, GeoPandas)</li><li>SQL-Kurse</li><li>KI-gestütztes Arbeiten mit Claude Code (Kurs Claude Code 101)</li></ul>
+
+<h3>QGIS – Grund- und Aufbaukurs</h3>
+<p><small>12/2025 – 02/2026 · cimdata Bildungsakademie GmbH</small></p>
+<ul><li>Räumliche Analyse, Kartografie und Webmapping</li><li>Abschluss mit zwei Projektarbeiten (jeweils mit 100 % bewertet)</li></ul>
 
 ## Berufserfahrung
 

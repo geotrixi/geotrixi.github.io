@@ -11,7 +11,7 @@ Ich bin Ingenieurin mit Abschluss in Vermessungswesen und vier Jahren Berufserfa
 Meine fachlichen Schwerpunkte liegen in der Arbeit mit Geodaten und GIS, ergänzt durch aktuelle Weiterbildungen in Python, SQL und Power BI.
   </p>
   <p>
-  <a href="/lebenslauf/">Lebenslauf ansehen</a>
+  <a href="/lebenslauf/">Lebenslauf ansehen</a> | <a href="/downloads/Lebenslauf_Natalie_Kammerzell.pdf">PDF</a>
   </p>
   </div>
 </div>
