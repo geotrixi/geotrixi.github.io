@@ -12,21 +12,23 @@ permalink: /lebenslauf/
 
 ## Kurzprofil
 
-<p>Ingenieurin mit abgeschlossenem Studium im Vermessungswesen und vier Jahren Berufserfahrung im GIS- und Katasterwesen. Fundierte Erfahrung in der Bearbeitung, Analyse und Aufbereitung von Geodaten, der Erstellung von Karten und technischen Planunterlagen sowie von Katasterunterlagen für Energie- und Eisenbahninfrastrukturprojekte. Kenntnisse in statistischer und räumlicher Datenanalyse (u. a. Regressionsanalyse, räumliche Interpolation). Gute Kenntnisse in QGIS sowie praktische Erfahrung mit Esri ArcGIS Pro und WebGIS (QGIS Cloud, qgis2web). Grundkenntnisse in SQL, PostgreSQL/PostGIS und Python (pandas, GeoPandas) aus Weiterbildungen. Aktuelle Weiterbildung im KI-gestützten Arbeiten mit Claude Code.</p>
+<p>Ingenieurin mit abgeschlossenem Studium im Vermessungswesen und vier Jahren Berufserfahrung im GIS- und Katasterwesen. Fundierte Erfahrung in der Bearbeitung, Analyse und Aufbereitung von Geodaten sowie in der Erstellung von Karten, Lageplänen und Katasterunterlagen für Energie- und Bahnprojekte. Kenntnisse in statistischer und räumlicher Datenanalyse (u. a. Regressionsanalyse, räumliche Interpolation). Gute Kenntnisse in QGIS sowie praktische Erfahrung mit Esri ArcGIS Pro und WebGIS (QGIS Cloud, qgis2web). Grundkenntnisse in SQL, PostgreSQL/PostGIS und Python (pandas, GeoPandas) aus Weiterbildungen. Aktuelle Weiterbildung im KI-gestützten Arbeiten mit Claude Code.</p>
 
 ## Projekte
 
+<p><a href="/#projects">Karten und Beschreibungen aller Projekte</a></p>
+
 <h3>Baulandpreise in Bayern 2022–2024 – Karten und statistische Auswertung</h3>
-<p><small>2026 · Portfolio-Projekt, geo.kmzl.de</small></p>
+<p><small>2026</small></p>
 <ul><li>Zwei thematische Karten in QGIS: Kaufwerte für baureifes Land 2024 und Veränderung der Kauffälle 2022–2024 für alle 96 Kreise</li><li>Auswertung des Zusammenhangs zwischen Kaufwert und Entfernung zu München (Rangkorrelation nach Spearman, Python, KI-gestützt)</li></ul>
 <p><a href="/bauland/">Zum Projekt</a></p>
 
 <h3>Solarparks in Deutschland – GIS-Analyse</h3>
-<p><small>2026 · Eigenständiges Portfolio-Projekt, geo.kmzl.de</small></p>
+<p><small>2026</small></p>
 <ul><li>Analyse und kartografische Darstellung von PV-Anlagen auf Kreisebene (QGIS)</li></ul>
 
 <h3>Unfallzahlen in Bayern im Zeitvergleich – interaktive Webkarte</h3>
-<p><small>2026 · Eigenständiges Portfolio-Projekt, geo.kmzl.de</small></p>
+<p><small>2026</small></p>
 <ul><li>Datenaufbereitung, räumliche Analyse und Veröffentlichung als Webkarte (QGIS Cloud)</li></ul>
 
 ## Weiterbildung
@@ -72,7 +74,7 @@ permalink: /lebenslauf/
 
 - **QGIS, Esri ArcGIS Pro, MapInfo:** Räumliche Analyse von Vektor- und Rasterdaten
 - **Python (pandas, GeoPandas), SQL:** Grundkenntnisse in Datenverarbeitung und -analyse
-- **Power BI:** Interaktive Dashboards
+- **Power BI:** Interaktive Dashboards und Diagramme
 - **Geodatenbanken:** Grundkenntnisse in PostgreSQL, PostGIS
 - **Geodateninfrastrukturen:** GDI-DE, INSPIRE, OGC-Dienste (WMS/WFS), AAA-Datenmodell
 - **WebGIS / Webmapping:** QGIS Cloud, qgis2web
